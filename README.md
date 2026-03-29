@@ -1,0 +1,2 @@
+Este projeto em Python foi criado para calcular o consumo mensal e o valor mensal.
+O programa solicita a potência em watts e o tempo de uso diário, calcula o consumo em watts e o custo mensal em reais.
